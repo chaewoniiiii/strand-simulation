@@ -2,8 +2,6 @@
 
 A real-time 3D hair simulation in the browser, built with three.js. 80 strands hang under gravity, and you can grab, drag and pin them with the mouse. You can switch between curly and straight hair, drop in a sphere for the hair to collide with, and tweak the physics from a settings panel.
 
-**Demo:** https://chaewoniiiii.github.io/hair-simulation/
-
 ## How it works
 
 Each strand is a chain of 20 particles. Every frame the particles are moved by gravity, then a Follow-The-Leader pass pulls each particle back to its rest distance from the one above it, so strands bend but don't stretch. This is repeated 15 times per frame to keep the chain stiff. The first particle of every strand is fixed to the root.
