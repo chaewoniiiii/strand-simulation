@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/coco/2024/hair_simul",
+  "configFile": null,
+  "mode": "development",
+  "pid": 56829,
+  "startTime": "darwin:Fri Dec 18 06:58:53 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
