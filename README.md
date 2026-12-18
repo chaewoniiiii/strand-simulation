@@ -27,12 +27,12 @@ Strands close to the one you grab come along with it. Pinning affects the same p
 
 ## Run locally
 
-Requires Node.js 18 or newer.
+Requires Node.js 20.19+ (20.x) or 22.12+.
 
 ```bash
-git clone https://github.com/chaewoniiiii/hair-simulation.git
-cd hair-simulation/hair_simul
-npm install
+git clone https://github.com/chaewoniiiii/strand-simulation.git
+cd strand-simulation
+npm ci
 npm run dev
 ```
 
@@ -72,12 +72,11 @@ The default values live in the `params` object at the top of `main.js`. A high s
 ## Project layout
 
 ```
-hair_simul/
+strand-simulation/
   index.html       page entry
-  main.js          simulation, rendering, input and settings panel
-  vite.config.js   Vite config (relative base for GitHub Pages)
+  src/main.js      simulation, rendering, input and settings panel
+  netlify.toml     installs locked dependencies, builds and publishes dist/
   package.json
-.github/workflows/deploy.yml   builds hair_simul and deploys to GitHub Pages
 ```
 
 `main.js` has three classes: `HairSimulation` (one strand), `Hair` (all strands and their meshes) and `Grabber` (picking and dragging).
